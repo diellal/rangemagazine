@@ -1,0 +1,1887 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>RANGE — the full bandwidth of female thought</title>
+<meta name="description" content="RANGE is an independent magazine covering the full bandwidth of female thought — beauty, interiors, style, culture, politics, philosophy, and the life of the mind." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=GFS+Didot&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0D0D0D;
+    --paper: #FFFFFF;
+    --paper-warm: #F7F7F7;
+    --rule: #0D0D0D;
+    --muted: #7A7A7A;
+    --pop: #0D0D0D;         /* now black (was tomato red) */
+    --pop-2: #FFFFFF;       /* white — for accents on dark backgrounds */
+    --pop-3: #0D0D0D;
+    --display: "Bodoni Moda", "GFS Didot", "Playfair Display", "Didot", "Bodoni 72", "Times New Roman", serif;
+    --serif: "Fraunces", "Times New Roman", serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+    --max: 1360px;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+
+  /* ---------- Header / Masthead ---------- */
+  .tickertape {
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 8px 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .tickertape .inner {
+    display: inline-block;
+    padding-left: 100%;
+    animation: tick 45s linear infinite;
+  }
+  .tickertape span { margin-right: 48px; }
+  .tickertape .dot { color: var(--pop-2); }
+  @keyframes tick {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+  }
+
+  .subbar {
+    border-bottom: 1px solid var(--rule);
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .subbar .wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 10px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .subbar a:hover { color: var(--pop); }
+
+  .masthead {
+    border-bottom: 4px double var(--rule);
+    padding: 22px 28px 18px;
+    text-align: center;
+  }
+  .masthead .logo {
+    font-family: var(--display);
+    font-weight: 900;
+    font-style: normal;
+    font-size: clamp(54px, 12vw, 172px);
+    font-optical-sizing: auto;
+    font-variation-settings: "opsz" 96;
+    letter-spacing: 0.02em;
+    line-height: 0.92;
+    margin: 0;
+    cursor: pointer;
+    display: inline-block;
+    color: var(--ink);
+  }
+  .masthead .logo .the {
+    font-family: var(--display);
+    font-style: normal;
+    font-weight: 900;
+    font-size: 0.32em;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    color: var(--ink);
+    display: inline-block;
+    vertical-align: 0.60em;
+    margin-right: 0.14em;
+    font-variation-settings: "opsz" 96;
+    line-height: 1;
+  }
+  .masthead .logo .amp {
+    color: var(--ink);
+  }
+  .masthead .tagline {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-top: 10px;
+    color: var(--muted);
+  }
+
+  nav.primary {
+    border-bottom: 1px solid var(--rule);
+    border-top: 1px solid var(--rule);
+    background: var(--paper);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+  }
+  nav.primary .wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 36px;
+    flex-wrap: wrap;
+  }
+  nav.primary a {
+    font-family: var(--sans);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 12px;
+    padding: 16px 2px;
+    display: inline-block;
+    position: relative;
+  }
+  nav.primary a:hover { color: var(--pop); }
+  nav.primary a.active::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -1px;
+    height: 3px;
+    background: var(--pop);
+  }
+
+  /* ---------- Layout helpers ---------- */
+  .container {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 32px 28px 80px;
+  }
+
+  .kicker {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--pop);
+    margin-bottom: 10px;
+    display: inline-block;
+  }
+
+  .byline {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 10px;
+  }
+
+  h1.headline {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: clamp(40px, 6.5vw, 96px);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+  }
+  h2.headline {
+    font-family: var(--serif);
+    font-weight: 800;
+    font-size: clamp(28px, 3.2vw, 44px);
+    line-height: 1.02;
+    letter-spacing: -0.015em;
+    margin: 0 0 12px;
+  }
+  h3.headline {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0 0 10px;
+  }
+  h4.headline {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 19px;
+    line-height: 1.15;
+    margin: 0 0 8px;
+  }
+
+  .section-rule {
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+    border-top: 3px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 10px 0 10px;
+    margin: 48px 0 22px;
+  }
+  .section-rule .label {
+    font-family: var(--sans);
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+  }
+  .section-rule .label .sq {
+    display: inline-block;
+    width: 10px; height: 10px;
+    background: var(--pop);
+    margin-right: 10px;
+    vertical-align: 1px;
+  }
+  .section-rule .sub {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .section-rule .more {
+    margin-left: auto;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  .section-rule .more:hover { color: var(--pop); }
+
+  /* ---------- Hero / Lead ---------- */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  @media (min-width: 960px) {
+    .hero-grid { grid-template-columns: 1.6fr 1fr; gap: 44px; }
+  }
+
+  .hero-main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .hero-main .img-wrap {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #EEEEEE;
+  }
+  .hero-main .img-wrap img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform .6s ease;
+  }
+  .hero-main a:hover .img-wrap img { transform: scale(1.03); }
+  .hero-main .img-wrap .tag {
+    position: absolute; top: 14px; left: 14px;
+    background: var(--pop);
+    color: #fff;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    padding: 6px 10px;
+  }
+  .dek {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: clamp(17px, 1.5vw, 21px);
+    line-height: 1.4;
+    color: #222;
+    max-width: 62ch;
+    margin: 0 0 10px;
+  }
+
+  /* Right column in hero */
+  .hero-side {
+    display: grid;
+    gap: 20px;
+    align-content: start;
+  }
+  .side-story {
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 20px;
+  }
+  .side-story:last-child { border-bottom: none; padding-bottom: 0; }
+  .side-story .row {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+  .side-story .img-wrap {
+    aspect-ratio: 4/5;
+    overflow: hidden;
+    background: #EEEEEE;
+  }
+  .side-story .img-wrap img {
+    width: 100%; height: 100%; object-fit: cover;
+  }
+
+  /* ---------- Columns Grid (newspaper) ---------- */
+  .columns-3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    border-top: 1px solid var(--rule);
+    padding-top: 28px;
+  }
+  @media (min-width: 760px) {
+    .columns-3 { grid-template-columns: 1fr 1fr; }
+  }
+  @media (min-width: 1080px) {
+    .columns-3 { grid-template-columns: 1fr 1fr 1fr; }
+  }
+  .col-divider { position: relative; }
+  @media (min-width: 760px) {
+    .col-divider:not(:first-child)::before {
+      content: "";
+      position: absolute;
+      left: -16px; top: 0; bottom: 0;
+      width: 1px;
+      background: var(--ink);
+      opacity: 0.18;
+    }
+  }
+  .col-story { margin-bottom: 22px; }
+  .col-story .img-wrap {
+    aspect-ratio: 3/2;
+    overflow: hidden;
+    background: #EEEEEE;
+    margin-bottom: 12px;
+  }
+  .col-story .img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+  .col-story p.excerpt {
+    font-size: 15px;
+    line-height: 1.55;
+    margin: 6px 0 0;
+    color: #2b2a27;
+  }
+
+  /* ---------- Card Grid (category pages) ---------- */
+  .card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px 32px;
+  }
+  @media (min-width: 680px) { .card-grid { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 1040px) { .card-grid { grid-template-columns: 1fr 1fr 1fr; } }
+  .card .img-wrap {
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    background: #EEEEEE;
+    margin-bottom: 14px;
+  }
+  .card .img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+  .card:hover .img-wrap img { transform: scale(1.03); }
+
+  /* ---------- Featured block with pop color ---------- */
+  .featured-strip {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 56px 28px;
+    margin: 56px -28px 0;
+  }
+  .featured-strip .wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    align-items: center;
+  }
+  @media (min-width: 920px) {
+    .featured-strip .wrap { grid-template-columns: 1.2fr 1fr; gap: 60px; }
+  }
+  .featured-strip .kicker { color: var(--pop-2); }
+  .featured-strip h2.headline { color: var(--paper); font-size: clamp(32px, 4.8vw, 72px); }
+  .featured-strip .dek { color: #D8D8D8; }
+  .featured-strip .img-wrap {
+    aspect-ratio: 4/5;
+    overflow: hidden;
+    background: #202020;
+  }
+  .featured-strip .img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+  .featured-strip .btn {
+    display: inline-block;
+    margin-top: 18px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    padding: 14px 22px;
+    background: var(--paper);
+    color: var(--ink);
+    border: 2px solid var(--paper);
+  }
+  .featured-strip .btn:hover { background: transparent; color: var(--paper); }
+
+  /* ---------- Newsletter ---------- */
+  .newsletter {
+    border-top: 3px solid var(--rule);
+    border-bottom: 3px solid var(--rule);
+    padding: 56px 0;
+    margin: 72px 0 0;
+    text-align: center;
+  }
+  .newsletter h2 {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-style: italic;
+    font-size: clamp(34px, 5vw, 64px);
+    margin: 0 0 10px;
+    letter-spacing: -0.02em;
+  }
+  .newsletter h2 span { color: var(--pop); }
+  .newsletter p {
+    max-width: 52ch;
+    margin: 0 auto 22px;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 18px;
+  }
+  .newsletter form {
+    display: inline-flex;
+    gap: 0;
+    border: 2px solid var(--ink);
+    background: #fff;
+  }
+  .newsletter input[type="email"] {
+    border: 0;
+    padding: 14px 18px;
+    font-family: var(--mono);
+    font-size: 13px;
+    min-width: 260px;
+    outline: none;
+    background: transparent;
+  }
+  .newsletter button {
+    border: 0;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    padding: 14px 22px;
+    cursor: pointer;
+  }
+  .newsletter button:hover { background: transparent; color: var(--ink); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 64px 28px 28px;
+  }
+  footer .wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  @media (min-width: 760px) {
+    footer .wrap { grid-template-columns: 2fr 1fr 1fr 1fr; gap: 44px; }
+  }
+  footer h4 {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--pop-2);
+    margin: 0 0 14px;
+  }
+  footer .logo-f {
+    font-family: var(--display);
+    font-weight: 900;
+    font-style: normal;
+    font-size: 58px;
+    font-variation-settings: "opsz" 96;
+    letter-spacing: 0.02em;
+    line-height: 0.95;
+    margin: 0 0 10px;
+    color: var(--paper);
+  }
+  footer .logo-f .the {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 0.28em;
+    letter-spacing: 0.02em;
+    text-transform: lowercase;
+    color: var(--paper);
+    display: inline-block;
+    vertical-align: 0.55em;
+    margin-right: 0.06em;
+    font-variation-settings: normal;
+  }
+  footer .logo-f span { color: var(--paper); }
+  footer a { color: #D8D8D8; display: block; padding: 4px 0; font-size: 14px; }
+  footer a:hover { color: var(--pop-2); }
+  footer .fineprint {
+    max-width: var(--max);
+    margin: 44px auto 0;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #888;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  /* ---------- Article view ---------- */
+  .article-hero {
+    max-width: 940px;
+    margin: 0 auto 40px;
+    text-align: left;
+    padding: 20px 0 8px;
+  }
+  .article-hero .kicker { font-size: 12px; }
+  .article-hero h1 {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: clamp(40px, 6.4vw, 92px);
+    line-height: 0.96;
+    letter-spacing: -0.025em;
+    margin: 8px 0 14px;
+  }
+  .article-hero .dek {
+    font-size: clamp(18px, 1.8vw, 24px);
+    max-width: 70ch;
+  }
+  .article-hero .meta {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 14px 0;
+    margin: 26px 0 0;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  .article-hero .meta .author { color: var(--pop); }
+
+  .article-media {
+    max-width: 1200px;
+    margin: 0 auto 44px;
+  }
+  .article-media .img-wrap {
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    background: #EEEEEE;
+  }
+  .article-media img { width: 100%; height: 100%; object-fit: cover; }
+  .article-media figcaption {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 14px;
+    color: var(--muted);
+    padding: 10px 6px 0;
+    max-width: 900px;
+  }
+
+  .article-body {
+    max-width: 700px;
+    margin: 0 auto;
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.65;
+    color: #1a1a1a;
+  }
+  .article-body p { margin: 0 0 22px; }
+  .article-body p:first-of-type::first-letter {
+    float: left;
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: 88px;
+    line-height: 0.85;
+    padding: 8px 14px 0 0;
+    color: var(--pop);
+  }
+  .article-body h2 {
+    font-family: var(--serif);
+    font-weight: 800;
+    font-size: 30px;
+    letter-spacing: -0.01em;
+    margin: 38px 0 14px;
+  }
+  .article-body blockquote {
+    margin: 32px 0;
+    padding: 18px 0 18px 22px;
+    border-left: 4px solid var(--pop);
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 1.35;
+    color: #111;
+  }
+  .article-body ul, .article-body ol { margin: 0 0 22px 1.1em; }
+  .article-body li { margin: 6px 0; }
+  .article-body a { color: var(--pop); border-bottom: 1px solid currentColor; }
+  .article-body hr {
+    border: 0;
+    height: 1px;
+    background: var(--rule);
+    margin: 48px auto;
+    width: 80px;
+    opacity: 0.5;
+  }
+  .article-body hr + p:first-letter {
+    float: none;
+    font-size: inherit;
+    line-height: inherit;
+    padding: 0;
+    color: inherit;
+    font-weight: inherit;
+  }
+
+  .read-more {
+    max-width: 1200px;
+    margin: 72px auto 0;
+    padding-top: 28px;
+    border-top: 3px solid var(--rule);
+  }
+
+  /* ---------- About ---------- */
+  .about-hero {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 30px 0 50px;
+  }
+  .about-hero h1 {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: clamp(44px, 7vw, 110px);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    margin: 0 0 10px;
+  }
+  .about-hero h1 em { color: var(--pop); }
+  .about-body {
+    max-width: 700px;
+    margin: 0 auto;
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.65;
+  }
+  .about-body p { margin: 0 0 20px; }
+  .pillars {
+    max-width: 1200px;
+    margin: 60px auto 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  @media (min-width: 680px) { .pillars { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 960px) { .pillars { grid-template-columns: 1fr 1fr 1fr; } }
+  .pillar {
+    border: 1px solid var(--rule);
+    padding: 28px 24px;
+    background: var(--paper-warm);
+  }
+  .pillar .num {
+    font-family: var(--mono);
+    color: var(--pop);
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    margin-bottom: 8px;
+  }
+  .pillar h3 {
+    font-family: var(--serif);
+    font-weight: 800;
+    font-size: 26px;
+    margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+
+  /* ---------- Category page ---------- */
+  .cat-header {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    border-bottom: 3px solid var(--rule);
+    padding-bottom: 22px;
+    margin-bottom: 32px;
+    align-items: end;
+  }
+  @media (min-width: 760px) { .cat-header { grid-template-columns: 1fr auto; } }
+  .cat-header h1 {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: clamp(52px, 9vw, 140px);
+    letter-spacing: -0.03em;
+    line-height: 0.9;
+    margin: 0;
+  }
+  .cat-header h1 .slash { color: var(--pop); }
+  .cat-header .sub {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 19px;
+    color: var(--muted);
+    max-width: 38ch;
+  }
+
+  /* ---------- Breaking strip ---------- */
+  .breaking {
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 14px 0;
+    margin: 40px 0 10px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+  }
+  .breaking .tag {
+    background: var(--pop);
+    color: #fff;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding: 6px 10px;
+  }
+  .breaking .text {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 18px;
+  }
+
+  /* ---------- Picture grid (The Look) ---------- */
+  .picture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 180px;
+    gap: 8px;
+  }
+  @media (min-width: 720px) {
+    .picture-grid {
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 220px;
+    }
+  }
+  @media (min-width: 1080px) {
+    .picture-grid {
+      grid-template-columns: repeat(6, 1fr);
+      grid-auto-rows: 200px;
+    }
+  }
+  .pic {
+    position: relative;
+    overflow: hidden;
+    background: #EEEEEE;
+    margin: 0;
+  }
+  .pic img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease, filter .4s ease;
+    filter: grayscale(0.08);
+  }
+  .pic:hover img {
+    transform: scale(1.04);
+    filter: grayscale(0);
+  }
+  .pic figcaption {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    padding: 10px 12px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #fff;
+    background: linear-gradient(to top, rgba(0,0,0,0.65), rgba(0,0,0,0));
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity .25s ease, transform .25s ease;
+  }
+  .pic:hover figcaption { opacity: 1; transform: translateY(0); }
+
+  .pic-wide   { grid-column: span 2; }
+  .pic-tall   { grid-row: span 2; }
+  .pic-large  { grid-column: span 2; grid-row: span 2; }
+  @media (max-width: 719px) {
+    .pic-wide, .pic-large { grid-column: span 2; }
+    .pic-tall, .pic-large { grid-row: span 1; }
+  }
+
+  /* ---------- Quote block (editorial pull quote section) ---------- */
+  .pull-block {
+    border-top: 3px solid var(--rule);
+    border-bottom: 3px solid var(--rule);
+    padding: 70px 0;
+    margin: 60px 0 0;
+    text-align: center;
+  }
+  .pull-block blockquote {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 500;
+    font-size: clamp(28px, 4.5vw, 54px);
+    line-height: 1.2;
+    max-width: 22ch;
+    margin: 0 auto 18px;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+  .pull-block cite {
+    font-family: var(--mono);
+    font-style: normal;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* ---------- Comments ---------- */
+  .comments-section {
+    max-width: 700px;
+    margin: 72px auto 0;
+    padding-top: 0;
+  }
+  .comments-section .section-rule { margin-top: 0; }
+  .comment-form {
+    margin-bottom: 52px;
+  }
+  .comment-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  @media (max-width: 560px) { .comment-form .form-row { grid-template-columns: 1fr; } }
+  .comment-form input,
+  .comment-form textarea {
+    width: 100%;
+    border: 1px solid var(--rule);
+    background: var(--paper-warm);
+    font-family: var(--sans);
+    font-size: 15px;
+    padding: 13px 16px;
+    outline: none;
+    color: var(--ink);
+    transition: border-color .2s;
+    box-sizing: border-box;
+  }
+  .comment-form input:focus,
+  .comment-form textarea:focus { border-color: var(--ink); background: #fff; }
+  .comment-form textarea { resize: vertical; min-height: 110px; margin-bottom: 14px; }
+  .comment-form button {
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    padding: 14px 28px;
+    border: 2px solid var(--ink);
+    cursor: pointer;
+    transition: background .2s, color .2s;
+  }
+  .comment-form button:hover { background: transparent; color: var(--ink); }
+  .comment-list { list-style: none; padding: 0; margin: 0; }
+  .comment-item {
+    border-top: 1px solid rgba(0,0,0,0.12);
+    padding: 26px 0;
+  }
+  .comment-item:last-child { border-bottom: 1px solid rgba(0,0,0,0.12); }
+  .comment-meta {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 10px;
+  }
+  .comment-author {
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+  }
+  .comment-date {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .comment-text {
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.6;
+    color: #1a1a1a;
+    margin: 0;
+  }
+  .comment-empty {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 18px;
+    color: var(--muted);
+    padding: 24px 0 10px;
+  }
+
+  /* ---------- Utility ---------- */
+  .hidden { display: none !important; }
+  .clickable { cursor: pointer; }
+
+  /* ---------- Small screens ---------- */
+  @media (max-width: 640px) {
+    .container { padding: 20px 18px 60px; }
+    nav.primary .wrap { gap: 18px; padding: 0 16px; }
+    nav.primary a { font-size: 11px; padding: 12px 0; }
+    .subbar .wrap { padding: 8px 16px; font-size: 10px; }
+    .featured-strip { margin: 44px -18px 0; padding: 40px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Tickertape -->
+<div class="tickertape" aria-hidden="true">
+  <div class="inner">
+    <span>Vol. I, No. 01</span><span class="dot">●</span>
+    <span>Tuesday, April 21, 2026</span><span class="dot">●</span>
+    <span>The Inaugural Issue</span><span class="dot">●</span>
+    <span>On thinking out loud</span><span class="dot">●</span>
+    <span>On the senator, the friendship, and the dinner party</span><span class="dot">●</span>
+    <span>On having an opinion without asking permission</span><span class="dot">●</span>
+    <span>Welcome. Tell us what you think.</span><span class="dot">●</span>
+  </div>
+</div>
+
+<!-- Sub bar -->
+<div class="subbar">
+  <div class="wrap">
+    <div>Tuesday, April 21, 2026 · The Inaugural Issue</div>
+    <div>Weather: 68° & gloriously overcast in Brooklyn</div>
+    <div>Est. 2026</div>
+  </div>
+</div>
+
+<!-- Masthead -->
+<header class="masthead">
+  <a href="#/" class="logo" aria-label="Home">RANGE</a>
+  <div class="tagline">the full bandwidth of female thought</div>
+</header>
+
+<!-- Primary nav -->
+<nav class="primary" aria-label="Sections">
+  <div class="wrap" id="navlinks">
+    <a href="#/" data-route="home">Home Page</a>
+    <a href="#/journal" data-route="journal">Journal</a>
+    <a href="#/beauty" data-route="beauty">Beauty</a>
+    <a href="#/interiors" data-route="interiors">Home</a>
+    <a href="#/about" data-route="about">About</a>
+  </div>
+</nav>
+
+<!-- Main routed content -->
+<main id="app"></main>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logo-f">RANGE</div>
+      <p style="max-width: 46ch; font-size: 14px; color: #C8C8C8;">
+        An independent magazine covering the full bandwidth of female thought — beauty, interiors, style, culture, and the life of the mind. Published from a desk in Brooklyn.
+      </p>
+    </div>
+    <div>
+      <h4>Sections</h4>
+      <a href="#/journal">Journal</a>
+      <a href="#/beauty">Beauty</a>
+      <a href="#/interiors">Home</a>
+      <a href="#/about">About</a>
+    </div>
+    <div>
+      <h4>The Paper</h4>
+      <a href="#/about">About RANGE</a>
+      <a href="#/about">Masthead</a>
+      <a href="#/about">Contact</a>
+      <a href="#/about">Advertise</a>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Substack</a>
+      <a href="#">Pinterest</a>
+      <a href="#">TikTok</a>
+    </div>
+  </div>
+  <div class="fineprint">
+    <div>© 2026 RANGE Media. Printed on the internet.</div>
+    <div>Privacy · Terms · Cookies</div>
+  </div>
+</footer>
+
+<script>
+// ===========================================================================
+//  ARTICLE DATA
+// ===========================================================================
+const ARTICLES = [
+  {
+    slug: "a-first-note",
+    category: "journal",
+    kicker: "Issue No. 01 / A First Note",
+    title: "A First Note",
+    dek: "On a mind that refuses to stay in one room, and the magazine it asked for.",
+    author: "The Editor",
+    readTime: "4 min read",
+    date: "April 21, 2026",
+    image: "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1600&q=80&auto=format&fit=crop",
+    imageFallback: "https://picsum.photos/seed/range-first-note/1600/1200",
+    caption: "A desk, mid-thought. The first word of anything is the hardest. Photograph for RANGE.",
+    body: `
+      <p>There is no shortage of things I want to do.</p>
+
+      <p>That is the problem.</p>
+
+      <p>My mind does not move in a straight line. It jumps, circles, disappears, returns, and then runs toward something else entirely. Maybe that is the ADHD I say I have, and that a psychologist strongly suggested. Maybe it is fear of commitment. Maybe it is too much free time and not enough structure. Or maybe it is simply what it feels like to have a mind that refuses to stay in one room for too long.</p>
+
+      <p>I have reached the age where I thought the question would have answered itself.</p>
+
+      <p>Should I do a PhD? Start a business? Keep applying for corporate jobs? Join the army? Become a firefighter, an EMT, a beauty advisor, an event coordinator? Should I start an animal rescue, or do something that helps families in need? Should I do another bachelor&rsquo;s degree? Study law? Buy a beautiful camera and become a travel photographer?</p>
+
+      <p>I do not know. And I am tired of pretending that not knowing means there is something wrong with me.</p>
+
+      <p>Because the truth is, I do not feel empty. I feel full. Full of interests, ideas, ambitions, curiosities, and possible selves. The difficulty is not a lack of desire, but the presence of too much of it.</p>
+
+      <p>I have a feeling I am not alone in that.</p>
+
+      <p>We live in a time that worships clarity. Pick a lane. Build a brand. Specialize. Commit. Become easy to explain. But some of us are not easy to explain. We care about work and beauty, money and ethics, design and politics, lipstick and power. We want a beautiful home and a meaningful life. We want to read theory and buy perfume. We want to think about physics, God, philosophy, ambition, aesthetics, and the small rituals that make life feel worth inhabiting.</p>
+
+      <blockquote>That is not confusion. It is a mind refusing to shrink.</blockquote>
+
+      <p>That is part of why I wanted to start this magazine. I wanted a place big enough for all of it. A place where beauty would not be treated as stupidity, and intellect would not require ugliness. A place where a woman could care about perfume and politics, a lamp and a war, a lipstick and a moral question, the texture of a room and the structure of power, all before lunch.</p>
+
+      <p>Maybe this magazine is also my way of discovering what stays. What I return to. What keeps pulling at me hard enough to become not just an interest, but a life.</p>
+
+      <hr />
+
+      <p>When I first started thinking about this site, the biggest question was simple: who is it for?</p>
+
+      <p>It is for women with taste and a point of view. For women whose minds do not move in tidy lines. For women who think broadly, notice everything, and refuse to separate beauty from seriousness.</p>
+
+      <p>So this is where I begin: not with certainty, but with appetite. Not with one answer, but with many questions. Not with a fixed identity, but with the belief that a woman&rsquo;s mind can be spacious, contradictory, ambitious, aesthetic, intelligent, unfinished, and entirely her own.</p>
+
+      <p>That, to me, is enough reason to start.</p>
+    `
+  },
+
+  {
+    slug: "finding-your-talent",
+    category: "journal",
+    kicker: "Journal / The Essay",
+    title: "What do we do when we can't find our talent?",
+    dek: "On the long middle — the waiting, the trying, and the unpopular suspicion that some of us are simply slower to arrive.",
+    author: "The Editor",
+    readTime: "5 min read",
+    date: "April 18, 2026",
+    image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=1600&q=80&auto=format&fit=crop",
+    imageFallback: "https://picsum.photos/seed/range-talent/1600/1200",
+    caption: "A placeholder image. Swap this for one of your own.",
+    body: `
+      <p>Some people seem to know what they are for by the age of seven. The rest of us walk around for years holding a vague, flickering sense that we are meant for something — but not this, and not yet.</p>
+
+      <p>The question everyone asks — at parties, on dates, in interviews, in our own heads at 2 a.m. — is <em>what is your talent?</em> What if the honest answer is: I do not know, and I have not yet figured out the polite way to say so?</p>
+
+      <p>This piece is for the long middle. The waiting. The trying. The quiet panic of watching other people arrive. And the unpopular, I think true, suspicion that some of us are simply slower to land — and that landing at all is still the only thing that counts.</p>
+
+      <p><em>More to come. This is a first sketch.</em></p>
+    `
+  },
+
+  {
+    slug: "why-humans-lie",
+    category: "journal",
+    kicker: "Journal / The Essay",
+    title: "Why do humans lie?",
+    dek: "The first lies are small. Somewhere between the cookie and adulthood, we get very good at it. A short inquiry into what the truth costs.",
+    author: "The Editor",
+    readTime: "4 min read",
+    date: "April 14, 2026",
+    image: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=1600&q=80&auto=format&fit=crop",
+    imageFallback: "https://picsum.photos/seed/range-lies/1600/1200",
+    caption: "A placeholder image. Swap this for one of your own.",
+    body: `
+      <p>The first lies are small. A child says she did not eat the cookie; the crumbs on the collar tell another story. We learn, early and fast, that the truth is not always convenient.</p>
+
+      <p>The interesting question is not <em>do we lie</em> — we do, constantly, to ourselves most of all. The interesting question is <em>what for</em>. To protect someone. To protect ourselves. To keep the peace at dinner. To be liked. To be hired. To seem, for one more evening, like the kind of person we would prefer to be.</p>
+
+      <p>Every lie is, in some way, a small theory about what the truth would cost.</p>
+
+      <p><em>More to come. This is a first sketch.</em></p>
+    `
+  },
+
+  {
+    slug: "bags-sell-kidney-for",
+    category: "beauty",
+    kicker: "Beauty / The List",
+    title: "Bags I could never afford, but I'd sell my kidney for",
+    dek: "A list, entirely honest, of the bags I think about when I cannot sleep. Not recommendations. A description, for both of us, to keep going back to.",
+    author: "The Editor",
+    readTime: "3 min read",
+    date: "April 10, 2026",
+    image: "https://images.unsplash.com/photo-1548036328-c9fa32d7ea5f?w=1600&q=80&auto=format&fit=crop",
+    imageFallback: "https://picsum.photos/seed/range-bags/1600/1200",
+    caption: "A placeholder image. Swap this for one of your own.",
+    body: `
+      <p>A list, as honest as it gets, of the bags I think about when I cannot sleep.</p>
+
+      <p>These are not recommendations. I cannot afford any of them. I am not going to tell you to buy them. I am going to describe them in detail so that both of us can keep thinking about them, possibly for years, like grown women.</p>
+
+      <ol>
+        <li><strong>The Hermès Kelly, in Étoupe.</strong> A building with a handle.</li>
+        <li><strong>The Loewe Puzzle, small.</strong> Architecture for people who eat lunch standing up.</li>
+        <li><strong>The Bottega Jodie, in parakeet.</strong> A bag that apologizes for nothing.</li>
+        <li><strong>The Chanel 19, in beige.</strong> My grandmother, if she had been a banker.</li>
+        <li><strong>The Margiela Glam Slam.</strong> A pillow. A joke. I want it.</li>
+      </ol>
+
+      <p><em>Draft list. Edit freely.</em></p>
+    `
+  },
+
+  {
+    slug: "top-five-pastas",
+    category: "journal",
+    kicker: "Journal / The List",
+    title: "My top 5 pastas",
+    dek: "A ranking, entirely subjective, of the five pastas I would eat every week for the rest of my life if I had to choose.",
+    author: "The Editor",
+    readTime: "3 min read",
+    date: "April 6, 2026",
+    image: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1600&q=80&auto=format&fit=crop",
+    imageFallback: "https://picsum.photos/seed/range-pastas/1600/1200",
+    caption: "A placeholder image. Swap this for one of your own.",
+    body: `
+      <p>A ranking, entirely subjective, of the five pastas I would eat every week for the rest of my life if I had to choose.</p>
+
+      <ol>
+        <li><strong>Cacio e pepe.</strong> Two ingredients, one god.</li>
+        <li><strong>Pasta alla Norma.</strong> Eggplant, tomato, ricotta salata. The most flattering pasta.</li>
+        <li><strong>Spaghetti alle vongole.</strong> The dish you order to test a restaurant.</li>
+        <li><strong>Orecchiette with sausage and broccoli rabe.</strong> A handshake between bitter and fat.</li>
+        <li><strong>Tagliatelle al ragù.</strong> If you have three hours, this is how to spend them.</li>
+      </ol>
+
+      <p>Fight me. Then eat with me.</p>
+    `
+  },
+
+  {
+    slug: "five-european-cities",
+    category: "journal",
+    kicker: "Journal / The Itinerary",
+    title: "5 European cities and their highlights",
+    dek: "A short, opinionated itinerary. Not the list the hotel concierge hands you. The single thing in each place I cannot stop recommending.",
+    author: "The Editor",
+    readTime: "5 min read",
+    date: "April 2, 2026",
+    image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1600&q=80&auto=format&fit=crop",
+    imageFallback: "https://picsum.photos/seed/range-cities/1600/1200",
+    caption: "A placeholder image. Swap this for one of your own.",
+    body: `
+      <p>A short, opinionated itinerary. Not the list of sights your hotel concierge will hand you. The single thing in each place I cannot stop recommending.</p>
+
+      <ol>
+        <li><strong>Paris.</strong> Not the Louvre. A long afternoon at the Musée de l'Orangerie with the Water Lilies, then a small glass of something bitter at the nearest café.</li>
+        <li><strong>Lisbon.</strong> Walk from Graça to Alfama at sunset. Eat a pastel de nata every day without apology.</li>
+        <li><strong>Rome.</strong> Wake up early. The city at 7 a.m. belongs to Romans and to you.</li>
+        <li><strong>Vienna.</strong> A long lunch at Café Central. A Klimt. A walk in the cold.</li>
+        <li><strong>Copenhagen.</strong> Rent a bicycle. Stop trying to be sophisticated.</li>
+      </ol>
+
+      <p><em>Expand each city into its own piece later. For now: a good Sunday read.</em></p>
+    `
+  },
+
+  {
+    slug: "what-makes-a-home-homey",
+    category: "interiors",
+    kicker: "Home / The Essay",
+    title: "What makes a home home-y?",
+    dek: "It is not the money. The margin between a three-million-dollar hotel lobby and a studio apartment that feels alive lives somewhere between care and accident.",
+    author: "The Editor",
+    readTime: "4 min read",
+    date: "March 28, 2026",
+    image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1600&q=80&auto=format&fit=crop",
+    imageFallback: "https://picsum.photos/seed/range-home/1600/1200",
+    caption: "A placeholder image. Swap this for one of your own.",
+    body: `
+      <p>It is not the money. I have been inside three-million-dollar apartments that felt like hotel lobbies — gorgeous, cold, somehow empty. And I have been inside studio apartments so alive I did not want to leave.</p>
+
+      <p>Home-y, whatever it is, lives in the margin between <em>care</em> and <em>accident</em>. It is the chipped mug you kept. The books stacked for reasons only you remember. The lamp that is a little too warm for the room but you bought it on a trip and cannot let it go.</p>
+
+      <p>A home that photographs well is not the same as a home that feels like one. Sometimes they overlap. Often they do not.</p>
+
+      <p><em>More to come. This is a first sketch.</em></p>
+    `
+  },
+
+  {
+    slug: "why-the-state-prevailed",
+    category: "journal",
+    kicker: "Journal / The Essay",
+    title: "Why did the state prevail in this current form of existence?",
+    dek: "The modern nation-state is, in historical terms, extremely new. A blink. So why this form — and is it holding?",
+    author: "The Editor",
+    readTime: "7 min read",
+    date: "March 22, 2026",
+    image: "https://images.unsplash.com/photo-1529274409346-c0b86c0d8ae9?w=1600&q=80&auto=format&fit=crop",
+    imageFallback: "https://picsum.photos/seed/range-state/1600/1200",
+    caption: "A placeholder image. Swap this for one of your own.",
+    body: `
+      <p>The state as we know it — the modern nation-state, with its borders and bureaucracies and passports — is, in historical terms, extremely new. A few hundred years old. A blink. And yet we treat it as if it has always been there, and always will be.</p>
+
+      <p>This piece is an attempt to ask the unfashionable question. Why this form? Why did <em>this</em> particular way of organizing human life beat out the alternatives — the city-state, the empire, the tribe, the commune, the church? What did it offer that the others did not?</p>
+
+      <p>And — the question I find more urgent — is it holding?</p>
+
+      <p><em>More to come. A long essay in the making.</em></p>
+    `
+  },
+
+  {
+    slug: "multiverse-sounds-ridiculous",
+    category: "journal",
+    kicker: "Journal / The Essay",
+    title: "Why does multiverse sound so ridiculous?",
+    dek: "An infinite number of parallel realities — convenient, unfalsifiable, a little embarrassing. And yet people I respect take it seriously.",
+    author: "The Editor",
+    readTime: "5 min read",
+    date: "March 16, 2026",
+    image: "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1600&q=80&auto=format&fit=crop",
+    imageFallback: "https://picsum.photos/seed/range-multiverse/1600/1200",
+    caption: "A placeholder image. Swap this for one of your own.",
+    body: `
+      <p>Every time I read a physics paper that mentions the multiverse, I have the same reaction: <em>come on</em>. It sounds like something a teenager invented to avoid a hard math problem. An infinite number of parallel realities, one for every coin toss that could have gone the other way — convenient, unfalsifiable, and, in a certain light, faintly embarrassing.</p>
+
+      <p>And yet people I respect, and papers I read, take it seriously.</p>
+
+      <p>So this is my honest attempt: to sit with the idea long enough to figure out whether it is as silly as it sounds, or whether I am, in the worst case, the teenager.</p>
+
+      <p><em>More to come. I am still reading.</em></p>
+    `
+  }
+];
+
+// ===========================================================================
+//  ROUTER
+// ===========================================================================
+const app = document.getElementById("app");
+const navLinks = document.getElementById("navlinks");
+
+function setActiveNav(routeName) {
+  navLinks.querySelectorAll("a").forEach(a => {
+    a.classList.toggle("active", a.dataset.route === routeName);
+  });
+}
+
+function route() {
+  const hash = window.location.hash || "#/";
+  window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
+
+  if (hash === "#/" || hash === "") {
+    setActiveNav("home");
+    return renderHome();
+  }
+  if (hash === "#/about") {
+    setActiveNav("about");
+    return renderAbout();
+  }
+  if (hash.startsWith("#/article/")) {
+    const slug = hash.replace("#/article/", "");
+    const article = ARTICLES.find(a => a.slug === slug);
+    if (!article) return renderHome();
+    setActiveNav(article.category);
+    return renderArticle(article);
+  }
+  if (hash.startsWith("#/")) {
+    const cat = hash.replace("#/", "");
+    const catMap = {
+      "journal":   { name: "Journal",  category: "journal",   route: "journal",   sub: "Essays, dispatches, the morning, the week's shopping list." },
+      "beauty":    { name: "Beauty",   category: "beauty",    route: "beauty",    sub: "Makeup, perfume, skin — the small daily practices of looking at yourself." },
+      "interiors": { name: "Home",     category: "interiors", route: "interiors", sub: "Apartments, objects, color — the rooms worth sitting in." }
+    };
+    const info = catMap[cat];
+    if (!info) return renderHome();
+    setActiveNav(info.route);
+    return renderCategory(info.category, info);
+  }
+  setActiveNav("home");
+  return renderHome();
+}
+
+window.addEventListener("hashchange", route);
+
+// ===========================================================================
+//  HELPERS
+// ===========================================================================
+function articleImg(article, cls = "") {
+  return `<img src="${article.image}" alt="${escapeHtml(article.title)}" loading="lazy" onerror="this.onerror=null;this.src='${article.imageFallback}';" class="${cls}">`;
+}
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;" })[c]);
+}
+function excerpt(article, n=140) {
+  const text = article.body.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  return text.length > n ? text.slice(0, n).replace(/\s+\S*$/, "") + "…" : text;
+}
+function catLabel(cat) {
+  return { journal: "Journal", beauty: "Beauty", interiors: "Home" }[cat] || cat;
+}
+function articleLink(article) { return `#/article/${article.slug}`; }
+
+// ===========================================================================
+//  HOME
+// ===========================================================================
+function renderHome() {
+  const bySlug = (s) => ARTICLES.find(a => a.slug === s);
+  const lead = bySlug("a-first-note");
+  const side1 = bySlug("what-makes-a-home-homey");
+  const side2 = bySlug("bags-sell-kidney-for");
+  const featured = bySlug("top-five-pastas");
+
+  const beauty = ARTICLES.filter(a => a.category === "beauty").slice(0, 3);
+  const interiors = ARTICLES.filter(a => a.category === "interiors").slice(0, 3);
+  const journalPicks = ARTICLES.filter(a => a.category === "journal" && a.slug !== "a-first-note").slice(0, 6);
+
+  app.innerHTML = `
+    <div class="container">
+
+      <!-- Breaking -->
+      <div class="breaking">
+        <span class="tag">The Inaugural Issue</span>
+        <span class="text">A new independent magazine — on beauty, interiors, style, culture, and the full bandwidth of female thought.</span>
+      </div>
+
+      <!-- Hero / Front page -->
+      <section class="hero-grid" aria-label="Front page">
+        <div class="hero-main">
+          <a href="${articleLink(lead)}" style="color:inherit">
+            <div class="img-wrap">
+              <span class="tag">${catLabel(lead.category)}</span>
+              ${articleImg(lead)}
+            </div>
+            <span class="kicker">${lead.kicker}</span>
+            <h1 class="headline">${lead.title}</h1>
+            <p class="dek">${lead.dek}</p>
+            <div class="byline">By ${lead.author} · ${lead.readTime} · ${lead.date}</div>
+            <div style="margin-top: 14px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--pop);">Read the piece →</div>
+          </a>
+        </div>
+
+        <aside class="hero-side">
+          ${[side1, side2].map(s => `
+            <div class="side-story">
+              <a href="${articleLink(s)}">
+                <div class="row">
+                  <div>
+                    <span class="kicker">${s.kicker}</span>
+                    <h2 class="headline" style="font-size: clamp(22px, 2vw, 30px);">${s.title}</h2>
+                    <p class="dek" style="font-size: 16px; margin-top:6px;">${s.dek}</p>
+                    <div class="byline">By ${s.author}</div>
+                  </div>
+                  <div class="img-wrap">${articleImg(s)}</div>
+                </div>
+              </a>
+            </div>
+          `).join("")}
+
+          <div style="background: var(--paper-warm); border: 1px solid var(--rule); padding: 22px;">
+            <div class="kicker" style="color: var(--ink)">From the Editor</div>
+            <h3 class="headline" style="font-size: 22px; margin-bottom: 8px;">A letter, and an invitation</h3>
+            <p style="font-family: var(--serif); font-style: italic; font-size: 16px; line-height: 1.5; margin:0;">
+              Welcome to the first issue of RANGE. A magazine for minds that refuse to pick a lane — perfume and philosophy, a lamp and an argument, lipstick and a book. Read, argue, write back. — <strong>The Editor</strong>
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <!-- BEAUTY -->
+      <div class="section-rule">
+        <div class="label"><span class="sq"></span>Beauty</div>
+        <div class="sub">Makeup, perfume, skin — the small daily practices of looking at yourself</div>
+        <a class="more" href="#/beauty">See all →</a>
+      </div>
+      <div class="columns-3">
+        ${beauty.map(a => `
+          <div class="col-divider">
+            <article class="col-story">
+              <a href="${articleLink(a)}">
+                <div class="img-wrap">${articleImg(a)}</div>
+                <span class="kicker">${a.kicker}</span>
+                <h3 class="headline">${a.title}</h3>
+                <p class="excerpt">${excerpt(a, 150)}</p>
+                <div class="byline">By ${a.author} · ${a.readTime}</div>
+              </a>
+            </article>
+          </div>
+        `).join("")}
+        ${beauty.length < 3 ? `<div class="col-divider"></div>` : ""}
+      </div>
+
+      <!-- FEATURED STRIP -->
+      <div class="featured-strip">
+        <div class="wrap">
+          <div>
+            <span class="kicker">The Obsession</span>
+            <h2 class="headline">${featured.title}.</h2>
+            <p class="dek">${featured.dek}</p>
+            <a class="btn" href="${articleLink(featured)}">Read the Piece</a>
+          </div>
+          <div class="img-wrap">${articleImg(featured)}</div>
+        </div>
+      </div>
+
+      <!-- THE LOOK — masonry picture grid -->
+      <div class="section-rule">
+        <div class="label"><span class="sq"></span>The Look</div>
+        <div class="sub">This week in pictures</div>
+      </div>
+      <div class="picture-grid">
+        <figure class="pic pic-large">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1400&q=80&auto=format&fit=crop" alt="Interior detail"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/look1/1200/1200';" loading="lazy">
+          <figcaption>Detail, Kyoto</figcaption>
+        </figure>
+        <figure class="pic pic-tall">
+          <img src="https://images.unsplash.com/photo-1617897903246-719242758050?w=900&q=80&auto=format&fit=crop" alt="Beauty still life"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/look2/800/1200';" loading="lazy">
+          <figcaption>Still life, morning</figcaption>
+        </figure>
+        <figure class="pic">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=900&q=80&auto=format&fit=crop" alt="Ceramics"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/look3/800/800';" loading="lazy">
+          <figcaption>Handmade, Puglia</figcaption>
+        </figure>
+        <figure class="pic">
+          <img src="https://images.unsplash.com/photo-1524638431109-93d95c968f03?w=900&q=80&auto=format&fit=crop" alt="Flowers"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/look4/800/800';" loading="lazy">
+          <figcaption>Desk flowers</figcaption>
+        </figure>
+        <figure class="pic pic-wide">
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?w=1400&q=80&auto=format&fit=crop" alt="Linen napkins"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/look5/1200/600';" loading="lazy">
+          <figcaption>Linen, folded twice</figcaption>
+        </figure>
+        <figure class="pic pic-tall">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=900&q=80&auto=format&fit=crop" alt="Coffee"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/look6/800/1200';" loading="lazy">
+          <figcaption>First cup</figcaption>
+        </figure>
+        <figure class="pic">
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=900&q=80&auto=format&fit=crop" alt="Shoes"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/look7/800/800';" loading="lazy">
+          <figcaption>Ballet flats</figcaption>
+        </figure>
+        <figure class="pic">
+          <img src="https://images.unsplash.com/photo-1486308510493-aa64833637bc?w=900&q=80&auto=format&fit=crop" alt="Architecture"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/look8/800/800';" loading="lazy">
+          <figcaption>Stair, Lisbon</figcaption>
+        </figure>
+        <figure class="pic pic-wide">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1400&q=80&auto=format&fit=crop" alt="Bedroom"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/look9/1200/600';" loading="lazy">
+          <figcaption>Bedroom, unmade</figcaption>
+        </figure>
+      </div>
+
+      <!-- Editorial pull quote -->
+      <section class="pull-block">
+        <blockquote>"A room is a kind of self-portrait. Decorate it slowly."</blockquote>
+        <cite>— From the editor's notes, Spring '26</cite>
+      </section>
+
+      <!-- HOME (interiors) -->
+      <div class="section-rule">
+        <div class="label"><span class="sq"></span>Home</div>
+        <div class="sub">Apartments, objects, color — the rooms worth sitting in</div>
+        <a class="more" href="#/interiors">See all →</a>
+      </div>
+      <div class="columns-3">
+        ${interiors.map(a => `
+          <div class="col-divider">
+            <article class="col-story">
+              <a href="${articleLink(a)}">
+                <div class="img-wrap">${articleImg(a)}</div>
+                <span class="kicker">${a.kicker}</span>
+                <h3 class="headline">${a.title}</h3>
+                <p class="excerpt">${excerpt(a, 150)}</p>
+                <div class="byline">By ${a.author} · ${a.readTime}</div>
+              </a>
+            </article>
+          </div>
+        `).join("")}
+        ${interiors.length < 3 ? `<div class="col-divider"></div>` : ""}
+      </div>
+
+      <!-- JOURNAL -->
+      <div class="section-rule">
+        <div class="label"><span class="sq"></span>Journal</div>
+        <div class="sub">Essays, dispatches, mornings, and the week's shopping list</div>
+        <a class="more" href="#/journal">See all →</a>
+      </div>
+      <div class="columns-3">
+        ${journalPicks.map(a => `
+          <div class="col-divider">
+            <article class="col-story">
+              <a href="${articleLink(a)}">
+                <div class="img-wrap">${articleImg(a)}</div>
+                <span class="kicker">${a.kicker}</span>
+                <h3 class="headline">${a.title}</h3>
+                <p class="excerpt">${excerpt(a, 150)}</p>
+                <div class="byline">By ${a.author} · ${a.readTime}</div>
+              </a>
+            </article>
+          </div>
+        `).join("")}
+        ${journalPicks.length < 3 ? `<div class="col-divider"></div>` : ""}
+      </div>
+
+      <!-- Newsletter -->
+      <section class="newsletter">
+        <h2>Subscribe to <span>RANGE</span></h2>
+        <p>A weekly letter. One essay, one thing worth owning, one thing worth thinking about. Sent Tuesdays. Opinions included.</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Welcome ✷'; this.querySelector('input').value='';">
+          <input type="email" required placeholder="your@email.com" aria-label="Email" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </div>
+  `;
+}
+
+// ===========================================================================
+//  CATEGORY PAGE
+// ===========================================================================
+function renderCategory(cat, info) {
+  const posts = ARTICLES.filter(a => a.category === cat);
+  const lead = posts[0];
+  const rest = posts.slice(1);
+
+  app.innerHTML = `
+    <div class="container">
+      <div class="cat-header">
+        <div>
+          <span class="kicker">Section</span>
+          <h1><span class="slash">/</span>${info.name}</h1>
+        </div>
+        <div class="sub">${info.sub}</div>
+      </div>
+
+      ${lead ? `
+        <section class="hero-grid" aria-label="Lead story" style="margin-bottom: 40px;">
+          <div class="hero-main">
+            <a href="${articleLink(lead)}">
+              <div class="img-wrap">
+                <span class="tag">${catLabel(lead.category)}</span>
+                ${articleImg(lead)}
+              </div>
+              <span class="kicker">${lead.kicker}</span>
+              <h2 class="headline" style="font-size: clamp(34px, 5vw, 72px);">${lead.title}</h2>
+              <p class="dek">${lead.dek}</p>
+              <div class="byline">By ${lead.author} · ${lead.readTime} · ${lead.date}</div>
+            </a>
+          </div>
+          <aside class="hero-side">
+            <div style="background: var(--paper-warm); border: 1px solid var(--rule); padding: 22px;">
+              <div class="kicker" style="color: var(--ink)">In This Section</div>
+              <ul style="list-style: none; padding: 0; margin: 10px 0 0;">
+                ${posts.map(p => `<li style="padding: 10px 0; border-top: 1px solid rgba(0,0,0,0.15);"><a href="${articleLink(p)}" style="font-family: var(--serif); font-weight: 700; font-size: 17px;">${p.title}</a><div class="byline" style="margin-top: 4px;">${p.author}</div></li>`).join("")}
+              </ul>
+            </div>
+          </aside>
+        </section>
+      ` : ""}
+
+      ${rest.length ? `
+        <div class="section-rule">
+          <div class="label"><span class="sq"></span>More in ${info.name}</div>
+        </div>
+        <div class="card-grid">
+          ${rest.map(a => `
+            <article class="card">
+              <a href="${articleLink(a)}">
+                <div class="img-wrap">${articleImg(a)}</div>
+                <span class="kicker">${a.kicker}</span>
+                <h3 class="headline">${a.title}</h3>
+                <p class="excerpt" style="font-size: 15px; color: #2b2a27; margin: 6px 0 0;">${excerpt(a, 150)}</p>
+                <div class="byline">By ${a.author} · ${a.readTime}</div>
+              </a>
+            </article>
+          `).join("")}
+        </div>
+      ` : posts.length === 0 ? `<p style="font-family: var(--serif); font-style: italic; font-size: 20px;">New stories coming to this section soon.</p>` : ""}
+
+      <section class="newsletter">
+        <h2>More <span>${info.name}</span>, in your inbox</h2>
+        <p>Subscribe for weekly dispatches — essays, edits, and a short list of what we're loving.</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Welcome ✷'; this.querySelector('input').value='';">
+          <input type="email" required placeholder="your@email.com" aria-label="Email" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </div>
+  `;
+}
+
+// ===========================================================================
+//  ARTICLE PAGE
+// ===========================================================================
+function renderArticle(article) {
+  const related = ARTICLES.filter(a => a.slug !== article.slug && (a.category === article.category)).slice(0, 3);
+  const fallback = ARTICLES.filter(a => a.slug !== article.slug).slice(0, 3);
+  const showRelated = related.length ? related : fallback;
+
+  app.innerHTML = `
+    <div class="container">
+      <div class="article-hero">
+        <span class="kicker">${article.kicker}</span>
+        <h1>${article.title}</h1>
+        <p class="dek">${article.dek}</p>
+        <div class="meta">
+          <div>By <span class="author">${article.author}</span></div>
+          <div>${article.date}</div>
+          <div>${article.readTime}</div>
+          <div>Filed: ${catLabel(article.category)}</div>
+        </div>
+      </div>
+
+      <figure class="article-media">
+        <div class="img-wrap">${articleImg(article)}</div>
+        <figcaption>${article.caption}</figcaption>
+      </figure>
+
+      <div class="article-body">
+        ${article.body}
+      </div>
+
+      <div class="read-more">
+        <div class="section-rule" style="margin-top: 0;">
+          <div class="label"><span class="sq"></span>Keep Reading</div>
+        </div>
+        <div class="card-grid">
+          ${showRelated.map(a => `
+            <article class="card">
+              <a href="${articleLink(a)}">
+                <div class="img-wrap">${articleImg(a)}</div>
+                <span class="kicker">${a.kicker}</span>
+                <h3 class="headline">${a.title}</h3>
+                <p class="excerpt" style="font-size: 15px; color: #2b2a27; margin: 6px 0 0;">${excerpt(a, 140)}</p>
+                <div class="byline">By ${a.author}</div>
+              </a>
+            </article>
+          `).join("")}
+        </div>
+      </div>
+
+      <section class="newsletter">
+        <h2>Liked this? <span>Get the next one.</span></h2>
+        <p>RANGE is delivered once a week. One essay, one small shopping list, one thing worth your attention.</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Welcome ✷'; this.querySelector('input').value='';">
+          <input type="email" required placeholder="your@email.com" aria-label="Email" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+
+      ${article.slug === 'a-first-note' ? `
+      <div class="comments-section" id="comments">
+        <div class="section-rule">
+          <div class="label"><span class="sq"></span>Reader Thoughts</div>
+          <div class="sub" id="comment-count-label"></div>
+        </div>
+
+        <div class="comment-form">
+          <div class="form-row">
+            <input type="text" id="comment-name" placeholder="Your name" maxlength="60" />
+            <input type="text" id="comment-location" placeholder="Your city, optional" maxlength="60" />
+          </div>
+          <textarea id="comment-text" placeholder="Say something worth saying…" maxlength="1000"></textarea>
+          <button id="comment-submit">Leave a note</button>
+          <div id="comment-error" style="font-family:var(--mono);font-size:12px;color:#b00;margin-top:10px;display:none;"></div>
+        </div>
+
+        <ul class="comment-list" id="comment-list"></ul>
+      </div>
+      ` : ''}
+    </div>
+  `;
+  if (article.slug === 'a-first-note') initComments();
+}
+
+// ===========================================================================
+//  COMMENTS (for "a-first-note")
+// ===========================================================================
+const COMMENTS_KEY = 'range_comments_a-first-note';
+
+function loadComments() {
+  try {
+    return JSON.parse(localStorage.getItem(COMMENTS_KEY) || '[]');
+  } catch { return []; }
+}
+
+function saveComments(comments) {
+  try { localStorage.setItem(COMMENTS_KEY, JSON.stringify(comments)); } catch {}
+}
+
+function formatCommentDate(ts) {
+  const d = new Date(ts);
+  return d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+}
+
+function renderCommentList() {
+  const list = document.getElementById('comment-list');
+  const label = document.getElementById('comment-count-label');
+  if (!list) return;
+  const comments = loadComments();
+  label.textContent = comments.length === 0 ? 'No notes yet — be first.' :
+    comments.length === 1 ? '1 note' : `${comments.length} notes`;
+  if (comments.length === 0) {
+    list.innerHTML = `<li class="comment-empty">No one has written yet. The floor is yours.</li>`;
+    return;
+  }
+  list.innerHTML = comments.map(c => `
+    <li class="comment-item">
+      <div class="comment-meta">
+        <span class="comment-author">${escHtml(c.name)}${c.location ? ` <span style="font-weight:400;color:var(--muted);">— ${escHtml(c.location)}</span>` : ''}</span>
+        <span class="comment-date">${formatCommentDate(c.ts)}</span>
+      </div>
+      <p class="comment-text">${escHtml(c.text).replace(/\n/g, '<br>')}</p>
+    </li>
+  `).join('');
+}
+
+function escHtml(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function initComments() {
+  const btn = document.getElementById('comment-submit');
+  const errEl = document.getElementById('comment-error');
+  if (!btn) return;
+  renderCommentList();
+  btn.addEventListener('click', () => {
+    const name = document.getElementById('comment-name').value.trim();
+    const location = document.getElementById('comment-location').value.trim();
+    const text = document.getElementById('comment-text').value.trim();
+    errEl.style.display = 'none';
+    if (!name) { errEl.textContent = 'Please enter your name.'; errEl.style.display = 'block'; return; }
+    if (!text) { errEl.textContent = 'Please write something before submitting.'; errEl.style.display = 'block'; return; }
+    const comments = loadComments();
+    comments.unshift({ name, location, text, ts: Date.now() });
+    saveComments(comments);
+    document.getElementById('comment-name').value = '';
+    document.getElementById('comment-location').value = '';
+    document.getElementById('comment-text').value = '';
+    btn.textContent = 'Note left ✷';
+    setTimeout(() => btn.textContent = 'Leave a note', 2500);
+    renderCommentList();
+  });
+}
+
+// ===========================================================================
+//  ABOUT
+// ===========================================================================
+function renderAbout() {
+  app.innerHTML = `
+    <div class="container">
+      <div class="about-hero">
+        <span class="kicker">About</span>
+        <h1>RANGE is a magazine about <em>the full bandwidth</em> of female thought.</h1>
+      </div>
+
+      <div class="about-body">
+        <p>RANGE is an independent magazine — one woman's point of view on the things worth owning, reading, looking at, and thinking about. Beauty, perfume, interiors, art, style, travel, and the books and ideas that sit next to them. A magazine for the kind of reader who cares about the color of her lipstick and the shape of her argument in equal measure.</p>
+
+        <p>This is the page.</p>
+
+        <p>RANGE publishes once a week. One essay. One short dispatch — from a dressing table, a hotel room, a long afternoon. A list of what is worth your attention: something to buy, something to read, something to cook. The goal is to be useful, specific, and a little opinionated.</p>
+
+        <p>RANGE is edited from a desk in Brooklyn.</p>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar">
+          <div class="num">01</div>
+          <h3>The full bandwidth.</h3>
+          <p style="font-family: var(--serif); font-size: 16px; line-height: 1.55; margin: 0;">Lipstick and philosophy. A blush and a book. The bedside lamp and the argument about it. RANGE is about treating the small and the large with the same attention.</p>
+        </div>
+        <div class="pillar">
+          <div class="num">02</div>
+          <h3>Opinions, clearly held.</h3>
+          <p style="font-family: var(--serif); font-size: 16px; line-height: 1.55; margin: 0;">RANGE is a point of view. What is worth owning, what is worth wearing, what is worth the week of reading. Specific. A little opinionated. Occasionally wrong.</p>
+        </div>
+        <div class="pillar">
+          <div class="num">03</div>
+          <h3>A long attention span.</h3>
+          <p style="font-family: var(--serif); font-size: 16px; line-height: 1.55; margin: 0;">Not trying to be first. Trying to be right about something six months from now. The best pieces take a while, and they are allowed to.</p>
+        </div>
+      </div>
+
+      <div class="section-rule" style="margin-top: 60px;">
+        <div class="label"><span class="sq"></span>Masthead</div>
+      </div>
+      <div class="columns-3">
+        <div class="col-divider">
+          <div class="kicker">Editor in Chief</div>
+          <h4 class="headline">Claire Eun</h4>
+          <p style="margin: 4px 0 0; font-size: 15px;">Essays, politics, and whatever the argument is this week. Previously at The Cut and The Atlantic. Lives in Fort Greene.</p>
+        </div>
+        <div class="col-divider">
+          <div class="kicker">Society Editor</div>
+          <h4 class="headline">Yasmin Abrego</h4>
+          <p style="margin: 4px 0 0; font-size: 15px;">Manners, friendships, the dinner party as primary source. Previously at The New Yorker and New York Magazine.</p>
+        </div>
+        <div class="col-divider">
+          <div class="kicker">Culture &amp; The List</div>
+          <h4 class="headline">Priya Varghese</h4>
+          <p style="margin: 4px 0 0; font-size: 15px;">Books, beauty, films, and the things worth actually buying. Opinions held too strongly; rarely wrong.</p>
+        </div>
+      </div>
+
+      <section class="newsletter">
+        <h2>Join the <span>Paper</span></h2>
+        <p>A weekly letter from the editors. Free forever. One click to unsubscribe, no hard feelings.</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Welcome ✷'; this.querySelector('input').value='';">
+          <input type="email" required placeholder="your@email.com" aria-label="Email" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </div>
+  `;
+}
+
+// Initial route
+route();
+</script>
+</body>
+</html>
